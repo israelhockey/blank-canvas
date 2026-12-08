@@ -35,6 +35,12 @@ import { cn } from "@/lib/utils";
 import { EmailItem, parseEmail } from "./EmailItem";
 import { Field, StatusPill, fmtDay, isoDate, selectClass, smsHref, telHref, usd } from "./ui";
 
+/** Opens the phone's own Messages app with the text already written, to the customer's number. */
+const smsWithText = (phone: string | null | undefined, text: string) => {
+  const to = smsHref(phone);
+  return to ? `${to}?&body=${encodeURIComponent(text)}` : undefined;
+};
+
 /*
  * One job, one next step. The dialog always leads with the single action that moves the job
  * forward (confirm → remind → mark done → get paid → ask for a review); details sit below.
@@ -370,6 +376,18 @@ function JobBody({ job: initial, onClose }: { job: Job; onClose: () => void }) {
 
   const b = !!busy;
   const noEmail = !cust?.email;
+  const first = cust?.name.split(" ")[0] ?? "";
+  const confirmText =
+    `Hi ${first}, this is Simple Surface Carpet Cleaning. You're booked for ${fmtDay(date)}, ${win} arrival` +
+    `${address ? ` at ${address}` : ""}. Total ${usd(amountDue)}, no deposit, you pay after the job. ` +
+    `Please clear clothes and personal items off the furniture and floors before we arrive. ` +
+    `Questions? Just reply here. See you then!`;
+  const textConfirm = smsWithText(cust?.phone, confirmText);
+  const textButton = textConfirm ? (
+    <Button asChild variant="outline">
+      <a href={textConfirm}>Text confirmation</a>
+    </Button>
+  ) : null;
 
   /* ---------- the one next step ---------- */
   let next: ReactNode;
@@ -415,7 +433,9 @@ function JobBody({ job: initial, onClose }: { job: Job; onClose: () => void }) {
         hint={
           isPastOrToday
             ? "Mark it done, then collect payment."
-            : "Send a reminder the day before. Mark it done after the clean."
+            : textConfirm
+              ? "Tap Text confirmation to send it from your phone. Send a reminder the day before."
+              : "Send a reminder the day before. Mark it done after the clean."
         }
       >
         {isPastOrToday ? (
@@ -429,6 +449,7 @@ function JobBody({ job: initial, onClose }: { job: Job; onClose: () => void }) {
           </>
         ) : (
           <>
+            {textButton}
             <Button disabled={b || noEmail} onClick={remind}>
               {busy === "remind" ? "Sending…" : "Email reminder"}
             </Button>
