@@ -109,7 +109,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       ],
       [
         "Can you get pet smell out of a couch?",
-        "Normal pet odor usually comes out with cleaning. Heavy urine odor may need extra treatment, which we quote on site before doing anything.",
+        "Normal pet odor usually comes out with cleaning. Heavy urine odor may need our pet enzyme treatment, a $60 add-on, and we always ask before adding it.",
       ],
     ],
     related: ["keller/rug-cleaning", "keller/pet-stain-odor-removal", "upholstery-cleaning"],
@@ -201,14 +201,14 @@ export const LOCAL_PAGES: ContentPage[] = [
     slug: "pet-stain-odor-removal",
     title: "Pet Stain & Odor Removal Keller TX | Carpet, Rugs, Couches",
     description:
-      "Pet stain and odor removal in Keller, TX for carpet, rugs and couches. Eco-friendly pet treatment, rooms $50 flat, heavy odor quoted on site.",
+      "Pet stain and odor removal in Keller, TX for carpet, rugs and couches. Eco-friendly pet treatment, rooms $50 flat, pet enzyme treatment $60.",
     eyebrow: "Pet stains & odor · Keller, TX",
     h1: "Pet stain and odor removal in Keller, TX",
     intro:
-      "Dog accidents, cat spots and that smell that comes back on humid days. We treat pet stains and odor in carpet, rugs and couches in Keller homes. Carpet is $50 a room, and any heavy odor treatment is priced on site before we start.",
+      "Dog accidents, cat spots and that smell that comes back on humid days. We treat pet stains and odor in carpet, rugs and couches in Keller homes. Carpet is $50 a room, and our pet enzyme treatment for heavy odor is a $60 add-on.",
     image: "/img/clean-carpet-living-room-with-dog.jpg",
     imageAlt: "Dog lying on clean carpet in a bright living room",
-    price: "Rooms $50 · Heavy odor treatment quoted on site",
+    price: "Rooms $50 · Pet enzyme treatment +$60",
     serviceType: "Pet stain and odor removal",
     lowPrice: 50,
     preset: { room: 2, sofa: 1 },
@@ -226,7 +226,7 @@ export const LOCAL_PAGES: ContentPage[] = [
           "We look for spots, including old ones that don't show",
           "Each spot is pre-treated with an eco-friendly solution",
           "The carpet is cleaned with low-moisture steam and strong suction",
-          "Heavy odor areas get an extra odor treatment, priced before we do it",
+          "Heavy odor areas get a pet enzyme treatment ($60 add-on), only if you OK it",
           "Carpet dries in a few hours, so pets are back on it the same day",
         ],
         p: [],
@@ -253,7 +253,7 @@ export const LOCAL_PAGES: ContentPage[] = [
     faqs: [
       [
         "Can you get dog urine smell out of carpet in Keller?",
-        "Fresh spots usually come out with normal cleaning. Old urine and strong odor may need extra odor treatment, which we quote on site before starting.",
+        "Fresh spots usually come out with normal cleaning. Old urine and strong odor may need our pet enzyme treatment, a $60 add-on.",
       ],
       [
         "Is your pet treatment safe for my dog?",
@@ -261,7 +261,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       ],
       [
         "Do you charge extra for pet stains?",
-        "Normal spot treatment is included in the room price. Only heavy odor treatment costs extra, and you get the price first.",
+        "Normal spot treatment is included in the room price. Only the pet enzyme treatment for heavy odor is extra: $60, and only if you want it.",
       ],
       [
         "Can you treat pet stains on my couch too?",
@@ -311,7 +311,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       {
         h: "Stairs, closets and heavy stains",
         p: [
-          "Hallways and stairs are quoted on site because they vary so much from house to house. Closets are part of the room they open into. Heavy stains and pet odor treatment are priced after we see them, and we always give you the number before doing the work.",
+          "Hallways and stairs are quoted on site because they vary so much from house to house. Closets are part of the room they open into. Heavy stains are priced after we see them, pet enzyme treatment is a $60 add-on, and we always give you the number before doing the work.",
         ],
       },
       {
@@ -407,7 +407,7 @@ export const LOCAL_PAGES: ContentPage[] = [
         list: [
           "Hallways and stairs (quoted on site)",
           "Heavy stains that need extra work",
-          "Pet urine odor treatment",
+          "Pet enzyme odor treatment ($60 add-on)",
           "Commercial spaces, priced at $0.25 per sq ft after a free walkthrough",
         ],
         p: ["We always tell you the price of anything extra before we do it."],
@@ -434,7 +434,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       ],
       [
         "Is pre-treatment included?",
-        "Yes, for normal spots and traffic areas. Only heavy stains and pet odor treatment are extra, and you get the price first.",
+        "Yes, for normal spots and traffic areas. Only heavy stains and pet enzyme treatment ($60) are extra, and you get the price first.",
       ],
     ],
     related: [
@@ -489,7 +489,7 @@ export const LOCAL_PAGES: ContentPage[] = [
         h: "5. How do they handle pet stains?",
         p: [
           "Ask whether they treat the source of the odor or just the surface, and whether odor treatment costs extra. A good cleaner will look before quoting heavy pet odor rather than promising it'll all come out.",
-          "Our answer: normal spots are included, and heavy odor treatment is priced on site before we start.",
+          "Our answer: normal spots are included, and heavy odor gets our pet enzyme treatment for a $60 add-on.",
         ],
       },
       {

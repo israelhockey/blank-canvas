@@ -112,7 +112,7 @@ export const SERVICE_PAGES: ContentPage[] = [
       ],
       [
         "Can you get pet hair and odor out of a couch?",
-        "We vacuum pet hair before cleaning and treat spots during the clean. Heavy pet odor treatment is quoted on site after we see it.",
+        "We vacuum pet hair before cleaning and treat spots during the clean. Heavy pet odor gets our enzyme treatment, a $60 add-on.",
       ],
       [
         "Do I need to be home?",
@@ -196,14 +196,14 @@ export const SERVICE_PAGES: ContentPage[] = [
     slug: "pet-stain-odor-removal",
     title: "Pet Stain & Odor Removal Carpet Fort Worth | Simple Surface",
     description:
-      "Pet stain and odor removal for carpet, rugs and couches in Fort Worth and Tarrant County. Eco-friendly solutions, flat room prices, odor treatment quoted on site.",
+      "Pet stain and odor removal for carpet, rugs and couches in Fort Worth and Tarrant County. Eco-friendly solutions, flat room prices, pet enzyme treatment $60.",
     eyebrow: "Pet stains & odor · Fort Worth, TX",
     h1: "Pet stain & odor removal for carpet in Fort Worth",
     intro:
-      "Accidents happen. We clean pet stains out of carpet, rugs and upholstery with eco-friendly solutions, and treat odor where it starts. Rooms are a flat $50, and heavy odor treatment is quoted on site once we can see what's going on.",
+      "Accidents happen. We clean pet stains out of carpet, rugs and upholstery with eco-friendly solutions, and treat odor where it starts. Rooms are a flat $50, and our pet enzyme treatment for heavy odor is a $60 add-on.",
     image: "/img/clean-carpet-living-room-with-dog.jpg",
     imageAlt: "Dog relaxing on clean carpet in a bright living room",
-    price: "Rooms $50 · Odor treatment quoted on site",
+    price: "Rooms $50 · Pet enzyme treatment +$60",
     serviceType: "Pet stain and odor removal",
     lowPrice: 50,
     preset: { room: 2, sofa: 1 },
@@ -211,13 +211,13 @@ export const SERVICE_PAGES: ContentPage[] = [
       {
         h: "How we handle pet stains and odor",
         p: [
-          "A pet stain is two problems: the mark you can see and the odor that can soak below it. Normal cleaning lifts most fresh spots. Older urine spots and strong odors may need extra treatment, which is why we look first and give you the price before doing anything extra.",
+          "A pet stain is two problems: the mark you can see and the odor that can soak below it. Normal cleaning lifts most fresh spots. Older urine spots and strong odors may need our pet enzyme treatment, a $60 add-on, which we only do if you OK it.",
         ],
         list: [
           "We find the spots, including ones you might not see",
           "Spots are pre-treated with eco-friendly solutions",
           "The carpet is cleaned with low-moisture steam and strong extraction",
-          "Odor treatment is applied where it's needed, quoted on site",
+          "Pet enzyme treatment where it's needed, $60 add-on",
           "Floors dry in hours, so pets and kids are back on them the same day",
         ],
       },
@@ -236,14 +236,14 @@ export const SERVICE_PAGES: ContentPage[] = [
       {
         h: "Prices",
         p: [
-          "Carpet is $50 per room and $100 for a master suite. Sofas and sectionals are $100, chairs $50, and rugs from $50. Heavy pet odor treatment is quoted on site before we start. No deposit, and you pay after the job.",
+          "Carpet is $50 per room and $100 for a master suite. Sofas and sectionals are $100, chairs $50, and rugs from $50. Pet enzyme treatment for heavy odor is a $60 add-on. No deposit, and you pay after the job.",
         ],
       },
     ],
     faqs: [
       [
         "Can you get dog and cat urine smell out of carpet?",
-        "Fresh spots usually come out with normal cleaning. Older urine and strong odors may need extra odor treatment, which we quote on site after seeing it.",
+        "Fresh spots usually come out with normal cleaning. Older urine and strong odors may need our pet enzyme treatment, a $60 add-on.",
       ],
       [
         "Are your products safe for pets?",
@@ -251,7 +251,7 @@ export const SERVICE_PAGES: ContentPage[] = [
       ],
       [
         "Do you charge extra for pet stains?",
-        "Normal spot treatment is included in the room price. Heavy pet odor treatment is quoted on site, and we tell you the price before doing it.",
+        "Normal spot treatment is included in the room price. Pet enzyme treatment for heavy odor is a $60 add-on, and we always ask first.",
       ],
       [
         "Can you clean pet stains on a couch?",
@@ -285,7 +285,7 @@ export const SERVICE_PAGES: ContentPage[] = [
       {
         h: "Move-out carpet cleaning prices",
         p: [
-          "Each bedroom, living room or dining room is $50. A master suite, which is the main bedroom plus its bathroom and closet, is $100. A typical 3-bedroom move-out with a master suite comes to $250 before tax. Hallways, stairs, heavy stains and pet odor treatment are quoted on site.",
+          "Each bedroom, living room or dining room is $50. A master suite, which is the main bedroom plus its bathroom and closet, is $100. A typical 3-bedroom move-out with a master suite comes to $250 before tax. Hallways, stairs and heavy stains are quoted on site, and pet enzyme treatment is a $60 add-on.",
           "There's no deposit, and you pay after the job. Need a receipt for your landlord? We email one when you pay.",
         ],
       },
@@ -710,7 +710,7 @@ export const GUIDES: ContentPage[] = [
       {
         h: "When to call a pro",
         p: [
-          "If the spot keeps coming back, the whole room smells, or you've found several old spots, it's time for professional cleaning. We clean the carpet and treat pet odor where it's needed. Odor treatment is quoted on site, so you know the price before we start. Rooms are a flat $50.",
+          "If the spot keeps coming back, the whole room smells, or you've found several old spots, it's time for professional cleaning. We clean the carpet and treat pet odor where it's needed. Our pet enzyme treatment is a $60 add-on, and we always ask first. Rooms are a flat $50.",
         ],
       },
     ],
@@ -725,7 +725,7 @@ export const GUIDES: ContentPage[] = [
       ],
       [
         "How much does pet odor removal cost?",
-        "Carpet cleaning is $50 per room. Heavy pet odor treatment is quoted on site before we start.",
+        "Carpet cleaning is $50 per room. Pet enzyme treatment for heavy odor is a $60 add-on.",
       ],
     ],
     related: ["pet-stain-odor-removal", "upholstery-cleaning", "how-often-should-you-clean-carpet"],

@@ -26,7 +26,7 @@ export const CAPTIONS: { id: string; title: string; text: string }[] = [
   {
     id: "A6",
     title: "Pets welcome",
-    text: "Pets welcome. Messes too. 🐾 Eco-friendly solutions, and pet odor treatment quoted on site. Tell us about your pets when you book and we'll plan around them. [POST LINK]",
+    text: "Pets welcome. Messes too. 🐾 Eco-friendly solutions, and pet enzyme odor treatment for just $60 more. Tell us about your pets when you book and we'll plan around them. [POST LINK]",
   },
   {
     id: "A7",

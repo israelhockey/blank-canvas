@@ -65,6 +65,17 @@ export const ITEM_GROUPS: ItemGroup[] = [
       { id: "rugxl", name: "Oversize rug", sub: "Larger than 8×10", price: 100 },
     ],
   },
+  {
+    group: "Add-ons",
+    items: [
+      {
+        id: "petenzyme",
+        name: "Pet enzyme treatment",
+        sub: "Breaks down urine and pet odor at the source. Per room or piece",
+        price: 60,
+      },
+    ],
+  },
 ];
 
 export const ITEMS: Item[] = ITEM_GROUPS.flatMap((g) => g.items);

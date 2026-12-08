@@ -204,7 +204,7 @@ export function Pricing({ q, setQ, preset, setPreset, onVisible }: Props) {
             <div className="note-row">
               <InfoIcon />
               <span>
-                Hallways and stairs, heavy stains and pet odor treatment are quoted on site.
+                Hallways, stairs and heavy stains are quoted on site.
                 Commercial spaces are priced per square foot below.
               </span>
             </div>

@@ -56,6 +56,7 @@ const PRICE_LIST: [string, number, string?][] = [
   ["Recliner, armchair or loveseat cleaning", 50],
   ["Standard area rug cleaning", 50],
   ["Oversize area rug cleaning", 100],
+  ["Pet enzyme odor treatment add-on", 60],
   ["Commercial carpet cleaning, per square foot", 0.25, "square foot"],
 ];
 
