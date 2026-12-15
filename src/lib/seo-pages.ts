@@ -285,7 +285,7 @@ export const SERVICE_PAGES: ContentPage[] = [
       {
         h: "Move-out carpet cleaning prices",
         p: [
-          "Each bedroom, living room or dining room is $50. A master suite, which is the main bedroom plus its bathroom and closet, is $100. A typical 3-bedroom move-out with a master suite comes to $250 before tax. Hallways, stairs and heavy stains are quoted on site, and pet enzyme treatment is a $60 add-on.",
+          "Each bedroom, living room or dining room is $50. A master suite, which is the main bedroom plus its bathroom and closet, is $100. A typical 3-bedroom move-out with a master suite comes to $250 before tax. Hallways and standard staircases are $50 each. Heavy stains are quoted on site, and pet enzyme treatment is a $60 add-on.",
           "There's no deposit, and you pay after the job. Need a receipt for your landlord? We email one when you pay.",
         ],
       },
@@ -311,7 +311,7 @@ export const SERVICE_PAGES: ContentPage[] = [
     faqs: [
       [
         "How much is move-out carpet cleaning?",
-        "$50 per room and $100 for a master suite. A 3-bedroom home with a master suite is $250 plus tax. Stairs and heavy stains are quoted on site.",
+        "$50 per room and $100 for a master suite. A 3-bedroom home with a master suite is $250 plus tax. Hallways and standard staircases are $50 each. Heavy stains are quoted on site.",
       ],
       [
         "Will this help me get my deposit back?",
@@ -506,9 +506,8 @@ export const GUIDES: ContentPage[] = [
           "Some companies quote by square foot, charge extra for pre-treatment or add a trip fee. We keep it simple: flat per room or per piece. A few things are quoted on site because they vary a lot from home to home.",
         ],
         list: [
-          "Hallways and stairs",
+          "Oversize or winding staircases",
           "Heavy stains",
-          "Pet odor treatment",
           "Large commercial spaces (priced by walkthrough)",
         ],
       },

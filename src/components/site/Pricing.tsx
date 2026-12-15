@@ -204,7 +204,7 @@ export function Pricing({ q, setQ, preset, setPreset, onVisible }: Props) {
             <div className="note-row">
               <InfoIcon />
               <span>
-                Hallways, stairs and heavy stains are quoted on site.
+                Heavy stains and oversize or winding staircases are quoted on site.
                 Commercial spaces are priced per square foot below.
               </span>
             </div>

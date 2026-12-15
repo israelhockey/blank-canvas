@@ -44,6 +44,8 @@ export const ITEM_GROUPS: ItemGroup[] = [
     items: [
       { id: "room", name: "Room", sub: "Bedroom, family room, kitchen or dining room", price: 50 },
       { id: "master", name: "Master suite", sub: "Room + bathroom + closet", price: 100 },
+      { id: "hallway", name: "Hallway", sub: "Any standard hallway", price: 50 },
+      { id: "stairs", name: "Standard staircase", sub: "One straight flight of stairs", price: 50 },
     ],
   },
   {

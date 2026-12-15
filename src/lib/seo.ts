@@ -52,6 +52,8 @@ export function pageMeta(opts: {
 const PRICE_LIST: [string, number, string?][] = [
   ["Carpet cleaning, per room", 50, "room"],
   ["Master suite carpet cleaning", 100],
+  ["Hallway carpet cleaning", 50],
+  ["Standard staircase carpet cleaning", 50],
   ["Sofa or sectional cleaning", 100],
   ["Recliner, armchair or loveseat cleaning", 50],
   ["Standard area rug cleaning", 50],

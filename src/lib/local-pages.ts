@@ -311,7 +311,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       {
         h: "Stairs, closets and heavy stains",
         p: [
-          "Hallways and stairs are quoted on site because they vary so much from house to house. Closets are part of the room they open into. Heavy stains are priced after we see them, pet enzyme treatment is a $60 add-on, and we always give you the number before doing the work.",
+          "Hallways are $50 and a standard staircase is $50. Oversize or winding stairs are quoted on site. Closets are part of the room they open into. Heavy stains are priced after we see them, pet enzyme treatment is a $60 add-on, and we always give you the number before doing the work.",
         ],
       },
       {
@@ -405,7 +405,7 @@ export const LOCAL_PAGES: ContentPage[] = [
       {
         h: "What can change the price",
         list: [
-          "Hallways and stairs (quoted on site)",
+          "Hallways and standard staircases ($50 each)",
           "Heavy stains that need extra work",
           "Pet enzyme odor treatment ($60 add-on)",
           "Commercial spaces, priced at $0.25 per sq ft after a free walkthrough",
