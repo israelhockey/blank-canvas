@@ -86,6 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Simple Surface Carpet Cleaning: low-moisture carpet, tile, upholstery and rug cleaning in Fort Worth, TX. Plugs into a standard outlet, no hoses through your door, dry in hours.",
       },
       { name: "theme-color", content: "#0f1f38" },
+      { name: "msvalidate.01", content: "7971EB5B80D2608EC3B7EBE5185B8586" },
       { property: "og:site_name", content: "Simple Surface Carpet Cleaning" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "https://simplesurfacecarpetcleaning.com/og-image-v2.jpg" },
