@@ -516,6 +516,7 @@ function CalendarPage() {
           from={range.from}
           jobsOn={jobsOn}
           dayBlocked={dayBlocked}
+          onUnblock={(d) => void toggleBlock(d, null)}
           onOpen={(j) => setJob(j)}
         />
       )}
@@ -847,10 +848,7 @@ function TimeGrid({
                         </div>
                       ) : (
                         <DropdownMenu>
-                          <DropdownMenuTrigger
-                            disabled={blockedDay}
-                            className="group flex h-full w-full items-center justify-center rounded-md text-[11px] text-muted-foreground outline-none hover:bg-muted/60 data-[state=open]:bg-muted"
-                          >
+                          <DropdownMenuTrigger className="group flex h-full w-full items-center justify-center rounded-md text-[11px] text-muted-foreground outline-none hover:bg-muted/60 data-[state=open]:bg-muted">
                             <span
                               className={cn(
                                 !closed &&
@@ -865,18 +863,24 @@ function TimeGrid({
                               {fmtDay(k)}, {w}
                             </DropdownMenuLabel>
                             <DropdownMenuSeparator />
-                            <DropdownMenuItem onClick={() => void toggleBlock(k, w)}>
-                              {blk ? (
-                                <>
-                                  <Unlock className="mr-2 size-4" /> Open for online booking
-                                </>
-                              ) : (
-                                <>
-                                  <Lock className="mr-2 size-4" /> Block this window
-                                </>
-                              )}
-                            </DropdownMenuItem>
-                            {!blk && (
+                            {blockedDay ? (
+                              <DropdownMenuItem onClick={() => void toggleBlock(k, null)}>
+                                <Unlock className="mr-2 size-4" /> Open the whole day for booking
+                              </DropdownMenuItem>
+                            ) : (
+                              <DropdownMenuItem onClick={() => void toggleBlock(k, w)}>
+                                {blk ? (
+                                  <>
+                                    <Unlock className="mr-2 size-4" /> Open for online booking
+                                  </>
+                                ) : (
+                                  <>
+                                    <Lock className="mr-2 size-4" /> Block this window
+                                  </>
+                                )}
+                              </DropdownMenuItem>
+                            )}
+                            {!blk && !blockedDay && (
                               <DropdownMenuItem onClick={() => void toggleBlock(k, null)}>
                                 <Lock className="mr-2 size-4" /> Block the whole day
                               </DropdownMenuItem>
@@ -985,11 +989,13 @@ function ListView({
   from,
   jobsOn,
   dayBlocked,
+  onUnblock,
   onOpen,
 }: {
   from: Date;
   jobsOn: (d: string) => Job[];
   dayBlocked: (d: string) => boolean;
+  onUnblock: (d: string) => void;
   onOpen: (j: Job) => void;
 }) {
   const days = Array.from({ length: 31 }, (_, i) => addDays(from, i))
@@ -1018,7 +1024,10 @@ function ListView({
             {dayBlocked(k) && (
               <div className="text-xs text-muted-foreground">
                 <Lock className="mr-1 inline size-3" />
-                Blocked for online booking
+                Blocked for online booking ·{" "}
+                <button className="font-medium text-primary underline" onClick={() => onUnblock(k)}>
+                  Open it
+                </button>
               </div>
             )}
             {jobsOn(k)
