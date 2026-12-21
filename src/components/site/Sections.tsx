@@ -841,7 +841,7 @@ export function FinalCta() {
         className="final-img"
         src="/img/clean-carpet-living-room-with-dog.jpg"
         {...imgSize("/img/clean-carpet-living-room-with-dog.jpg")}
-        alt=""
+        alt="Freshly cleaned living room carpet with a dog relaxing on it"
         loading="lazy"
       />
       <div className="final-shade" aria-hidden="true" />
