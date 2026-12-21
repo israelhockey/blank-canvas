@@ -37,7 +37,7 @@ export function HubPage({
             <div className="cp-related-grid">
               {pages.map((p) => (
                 <a key={p.slug} className="cp-card" href={pagePath(p)}>
-                  <img src={p.image} {...imgSize(p.image)} alt="" loading="lazy" />
+                  <img src={p.image} {...imgSize(p.image)} alt={p.imageAlt} loading="lazy" />
                   <b>{p.h1}</b>
                   <span>{p.description}</span>
                 </a>
