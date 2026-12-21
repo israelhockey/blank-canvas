@@ -71,6 +71,10 @@ export type WalkthroughInput = z.input<typeof walkthroughSchema>;
 
 const looksLikeEmail = (s: string) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
 
+/** Copies the lead to the Sites Ops dashboard (server-only module, loaded on demand). */
+const sendLeadToHub = async (leadId: string | undefined) =>
+  (await import("@/lib/hub.server")).sendLeadToHub(leadId).catch(() => false);
+
 /** Finds the customer a website lead was saved under, for the "open in back office" link. */
 async function customerForLead(leadId: string | undefined): Promise<string | null> {
   if (!leadId) return null;
@@ -144,7 +148,7 @@ export const submitBooking = createServerFn({ method: "POST" })
       ["Page", data.page],
       ["Came from", data.source],
     ];
-    const customerId = await customerForLead(data.leadId);
+    const [customerId] = await Promise.all([customerForLead(data.leadId), sendLeadToHub(data.leadId)]);
     if (data.leadId && data.address) await saveJobAddress(data.leadId, data.address, data.zip);
     if (data.partialLeadId) await closePartialLead(data.partialLeadId);
     const alert = await sendEmail({
@@ -199,7 +203,7 @@ export const submitWalkthrough = createServerFn({ method: "POST" })
       ["Page", data.page],
       ["Came from", data.source],
     ];
-    const customerId = await customerForLead(data.leadId);
+    const [customerId] = await Promise.all([customerForLead(data.leadId), sendLeadToHub(data.leadId)]);
     return sendEmail({
       to: notifyList(),
       subject: `Commercial walkthrough: ${data.business} (${data.sqft.toLocaleString("en-US")} sq ft)`,
@@ -330,7 +334,7 @@ export const submitQuickLead = createServerFn({ method: "POST" })
     const phoneDigits = data.phone.replace(/\D/g, "").length;
     if (data.mode === "guide" ? !looksLikeEmail(data.email) : phoneDigits < 10)
       return { ok: false, error: "Missing contact details." };
-    const customerId = await customerForLead(data.leadId);
+    const [customerId] = await Promise.all([customerForLead(data.leadId), sendLeadToHub(data.leadId)]);
     if (data.mode === "guide")
       return sendStainGuide(
         data.name,

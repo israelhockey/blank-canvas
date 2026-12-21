@@ -33,3 +33,6 @@ use the editor.
 - Keep server environment loading out of client defines; alias only React Email's legacy entities/lib imports to the hoisted v4 copy, leaving modern entities subpaths to resolve against each importer's compatible version.
 - Keep owner-authorized Google Calendar integration separate from the existing read-only calendar feed; show a setup-needed state until an App User Connector client is linked, so consent is never falsely presented as available.
 - The Settings Sync Google Calendar button uses the existing read-only ICS subscription, not OAuth; reuse the saved feed token and never claim subscription completion from merely opening Google.
+
+## Sites Ops dashboard (lead hub)
+- Booking, commercial walkthrough and quick-lead requests are also posted to the owner's Sites Ops dashboard by `sendLeadToHub(leadId)` in `src/lib/hub.server.ts` (called beside `customerForLead` in each handler). It reads the saved lead with the service role, never throws, times out after 4 s, sends `notify: false` and the lead id as `external_id` so the dashboard skips duplicates. `SITES_OPS_LEADS_URL` overrides the endpoint; `off` disables it.
